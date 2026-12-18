@@ -1,0 +1,24 @@
+=== Historie: 2026-12-18 až 2026-12-18 (1 dní se záznamem) ===
+
+--- Posledních 14 dní: denní akce ---
+2026-12-18 Pá  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
+
+--- Typy denních akcí (celkem) ---
+  Sleva % | Móda a doplňky     1×  (100%)
+
+--- Které akce se opakují a kdy se mohou vrátit ---
+  Zatím se žádná akce neopakovala.
+  Zatím jednorázové: Sleva % | Móda a doplňky
+
+--- Typ akce podle dne v týdnu ---
+                              Po  Út  St  Čt  Pá  So  Ne
+  Sleva % | Móda a doplňky     0   0   0   0   1   0   0
+
+--- Slevové kódy ---
+  Moda25              1×   poprvé 2026-12-18, naposledy 2026-12-18
+
+--- Dlouhodobé / sezónní akce (zvlášť od denních) ---
+  2026-12-18 až 2026-12-18: Online | X-MAS Deals slevy na dárky až 60 %
+
+--- Existuje vzorec ve střídání? ---
+Zatím jen 1 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
