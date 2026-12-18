@@ -1,0 +1,38 @@
+name: Lidl akce - denní sběr
+
+on:
+  schedule:
+    - cron: "0 4 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Zavislosti
+        run: |
+          pip install requests beautifulsoup4 playwright
+          playwright install --with-deps chromium
+      - name: Sber akce
+        run: python tracker.py
+      - name: Export CSV
+        if: always()
+        run: python analyze.py --csv data/promos.csv
+      - name: Report a predpoved
+        if: always()
+        run: python analyze.py > data/report.txt
+      - name: Ulozit data
+        if: always()
+        run: |
+          git config user.name "lidl-tracker"
+          git config user.email "lidl-tracker@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: $(date -u +%F\ %H:%M)"
+          git push
