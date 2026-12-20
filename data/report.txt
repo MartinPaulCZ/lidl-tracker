@@ -1,28 +1,31 @@
-=== Historie: 2026-12-18 až 2026-12-19 (2 dní se záznamem) ===
+=== Historie: 2026-12-18 až 2026-12-20 (3 dní se záznamem) ===
 
 --- Posledních 14 dní: denní akce ---
 2026-12-18 Pá  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
 2026-12-19 So  Jen dnes řetězové pily a drtičky se slevou 30 % s kupónem v aplikaci Lidl Plus
+2026-12-20 Ne  Pouze dnes SLEVA 300 Kč při nákupu nad 2 000 Kč s kupónem v aplikaci Lidl Plus
 
 --- Typy denních akcí (celkem) ---
-  Sleva % | Móda a doplňky     1×  (50%)
-  Sleva % | Jiné               1×  (50%)
+  Sleva % | Móda a doplňky     1×  (33%)
+  Sleva % | Jiné               1×  (33%)
+  Sleva 300 Kč od 2000 Kč      1×  (33%)
 
 --- Které akce se opakují a kdy se mohou vrátit ---
   Zatím se žádná akce neopakovala.
-  Zatím jednorázové: Sleva % | Móda a doplňky; Sleva % | Jiné
+  Zatím jednorázové: Sleva % | Móda a doplňky; Sleva % | Jiné; Sleva 300 Kč od 2000 Kč
 
 --- Typ akce podle dne v týdnu ---
                               Po  Út  St  Čt  Pá  So  Ne
   Sleva % | Jiné               0   0   0   0   0   1   0
   Sleva % | Móda a doplňky     0   0   0   0   1   0   0
+  Sleva 300 Kč od 2000 Kč      0   0   0   0   0   0   1
 
 --- Slevové kódy ---
   Moda25              1×   poprvé 2026-12-18, naposledy 2026-12-18
 
 --- Dlouhodobé / sezónní akce (zvlášť od denních) ---
   2026-12-18 až 2026-12-18: Online | X-MAS Deals slevy na dárky až 60 %
-  2026-12-19 až 2026-12-19: Online
+  2026-12-19 až 2026-12-20: Online
 
 --- Existuje vzorec ve střídání? ---
-Zatím jen 2 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
+Zatím jen 3 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
