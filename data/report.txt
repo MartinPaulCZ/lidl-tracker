@@ -1,4 +1,4 @@
-=== Historie: 2026-12-18 až 2026-12-23 (6 dní se záznamem) ===
+=== Historie: 2026-12-18 až 2026-12-24 (7 dní se záznamem) ===
 
 --- Posledních 14 dní: denní akce ---
 2026-12-18 Pá  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
@@ -7,22 +7,25 @@
 2026-12-21 Po  Jen dnes sleva 25 % na matrace s kupónem v aplikaci Lidl Plus
 2026-12-22 Út  dnes SLEVA 200 Kč při nákupu nad 1 700 Kč v aplikaci Lidl Plus
 2026-12-23 St  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
+2026-12-24 Čt  dnes doprava zdarma s kupónem v aplikaci Lidl Plus
 
 --- Typy denních akcí (celkem) ---
-  Sleva % | Móda a doplňky     2×  (33%)
-  Sleva % | Jiné               2×  (33%)
-  Sleva 300 Kč od 2000 Kč      1×  (17%)
-  Sleva 200 Kč od 1700 Kč      1×  (17%)
+  Sleva % | Móda a doplňky     2×  (29%)
+  Sleva % | Jiné               2×  (29%)
+  Sleva 300 Kč od 2000 Kč      1×  (14%)
+  Sleva 200 Kč od 1700 Kč      1×  (14%)
+  Doprava zdarma               1×  (14%)
 
 --- Které akce se opakují a kdy se mohou vrátit ---
   akce                       počet  naposledy  odstup (medián/min/max)   další výskyt (odhad)
   Sleva % | Jiné                 2  2026-12-21   2.0 / 2 / 2             málo dat (potřeba 3 výskyty)
   Sleva % | Móda a doplňky       2  2026-12-23   5.0 / 5 / 5             málo dat (potřeba 3 výskyty)
   (odhad = poslední výskyt + typický odstup; je orientační, akce nemusí být pravidelné)
-  Zatím jednorázové: Sleva 300 Kč od 2000 Kč; Sleva 200 Kč od 1700 Kč
+  Zatím jednorázové: Sleva 300 Kč od 2000 Kč; Sleva 200 Kč od 1700 Kč; Doprava zdarma
 
 --- Typ akce podle dne v týdnu ---
                               Po  Út  St  Čt  Pá  So  Ne
+  Doprava zdarma               0   0   0   1   0   0   0
   Sleva % | Jiné               1   0   0   0   0   1   0
   Sleva % | Móda a doplňky     0   0   1   0   1   0   0
   Sleva 200 Kč od 1700 Kč      0   1   0   0   0   0   0
@@ -34,7 +37,7 @@
 --- Dlouhodobé / sezónní akce (zvlášť od denních) ---
   2026-12-18 až 2026-12-18: Online | X-MAS Deals slevy na dárky až 60 %
   2026-12-19 až 2026-12-21: Online
-  2026-12-22 až 2026-12-23: Online | Online dárkové karty
+  2026-12-22 až 2026-12-24: Online | Online dárkové karty
 
 --- Existuje vzorec ve střídání? ---
-Zatím jen 6 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
+Zatím jen 7 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
