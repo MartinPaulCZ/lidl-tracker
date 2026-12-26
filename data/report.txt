@@ -1,4 +1,4 @@
-=== Historie: 2026-12-18 až 2026-12-25 (8 dní se záznamem) ===
+=== Historie: 2026-12-18 až 2026-12-26 (9 dní se záznamem) ===
 
 --- Posledních 14 dní: denní akce ---
 2026-12-18 Pá  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
@@ -9,16 +9,17 @@
 2026-12-23 St  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
 2026-12-24 Čt  dnes doprava zdarma s kupónem v aplikaci Lidl Plus
 2026-12-25 Pá  (bez denní akce)
+2026-12-26 So  (bez denní akce)
 
-Pozn.: v 1 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Pokud to není pravda, pošlete text lišty a upravíme rozpoznávání.
+Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Pokud to není pravda, pošlete text lišty a upravíme rozpoznávání.
 
 --- Typy denních akcí (celkem) ---
-  Sleva % | Móda a doplňky     2×  (25%)
-  Sleva % | Jiné               2×  (25%)
-  Sleva 300 Kč od 2000 Kč      1×  (12%)
-  Sleva 200 Kč od 1700 Kč      1×  (12%)
-  Doprava zdarma               1×  (12%)
-  (bez denní akce)             1×  (12%)
+  Sleva % | Móda a doplňky     2×  (22%)
+  Sleva % | Jiné               2×  (22%)
+  (bez denní akce)             2×  (22%)
+  Sleva 300 Kč od 2000 Kč      1×  (11%)
+  Sleva 200 Kč od 1700 Kč      1×  (11%)
+  Doprava zdarma               1×  (11%)
 
 --- Které akce se opakují a kdy se mohou vrátit ---
   akce                       počet  naposledy  odstup (medián/min/max)   další výskyt (odhad)
@@ -29,7 +30,7 @@ Pozn.: v 1 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Poku
 
 --- Typ akce podle dne v týdnu ---
                               Po  Út  St  Čt  Pá  So  Ne
-  (bez denní akce)             0   0   0   0   1   0   0
+  (bez denní akce)             0   0   0   0   1   1   0
   Doprava zdarma               0   0   0   1   0   0   0
   Sleva % | Jiné               1   0   0   0   0   1   0
   Sleva % | Móda a doplňky     0   0   1   0   1   0   0
@@ -43,7 +44,7 @@ Pozn.: v 1 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Poku
   2026-12-18 až 2026-12-18: Online | X-MAS Deals slevy na dárky až 60 %
   2026-12-19 až 2026-12-21: Online
   2026-12-22 až 2026-12-24: Online | Online dárkové karty
-  2026-12-25 až 2026-12-25: Online | 25. 12. a 26. 12. sleva 10 % na vše s kupónem v aplikaci Lidl Plus
+  2026-12-25 až 2026-12-26: Online | 25. 12. a 26. 12. sleva 10 % na vše s kupónem v aplikaci Lidl Plus
 
 --- Existuje vzorec ve střídání? ---
-Zatím jen 8 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
+Zatím jen 9 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
