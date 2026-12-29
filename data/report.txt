@@ -1,4 +1,4 @@
-=== Historie: 2026-12-18 až 2026-12-28 (11 dní se záznamem) ===
+=== Historie: 2026-12-18 až 2026-12-29 (12 dní se záznamem) ===
 
 --- Posledních 14 dní: denní akce ---
 2026-12-18 Pá  dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
@@ -12,23 +12,24 @@
 2026-12-26 So  (bez denní akce)
 2026-12-27 Ne  Pouze dnes SLEVA 300 Kč při nákupu nad 2 000 Kč s kupónem v aplikaci Lidl Plus
 2026-12-28 Po  Pouze dnes DOPRAVA ZDARMA s kupónem v aplikaci Lidl Plus
+2026-12-29 Út  Pouze dnes SLEVA 300 Kč při nákupu nad 2 000 Kč s kupónem v aplikaci Lidl Plus
 
 Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Pokud to není pravda, pošlete text lišty a upravíme rozpoznávání.
 
 --- Typy denních akcí (celkem) ---
-  Sleva % | Móda a doplňky     2×  (18%)
-  Sleva % | Jiné               2×  (18%)
-  Sleva 300 Kč od 2000 Kč      2×  (18%)
-  Doprava zdarma               2×  (18%)
-  (bez denní akce)             2×  (18%)
-  Sleva 200 Kč od 1700 Kč      1×  (9%)
+  Sleva 300 Kč od 2000 Kč      3×  (25%)
+  Sleva % | Móda a doplňky     2×  (17%)
+  Sleva % | Jiné               2×  (17%)
+  Doprava zdarma               2×  (17%)
+  (bez denní akce)             2×  (17%)
+  Sleva 200 Kč od 1700 Kč      1×  (8%)
 
 --- Které akce se opakují a kdy se mohou vrátit ---
   akce                       počet  naposledy  odstup (medián/min/max)   další výskyt (odhad)
+  Sleva 300 Kč od 2000 Kč        3  2026-12-29   4.5 / 2 / 7             2027-01-02
   Doprava zdarma                 2  2026-12-28   4.0 / 4 / 4             málo dat (potřeba 3 výskyty)
   Sleva % | Jiné                 2  2026-12-21   2.0 / 2 / 2             málo dat (potřeba 3 výskyty)
   Sleva % | Móda a doplňky       2  2026-12-23   5.0 / 5 / 5             málo dat (potřeba 3 výskyty)
-  Sleva 300 Kč od 2000 Kč        2  2026-12-27   7.0 / 7 / 7             málo dat (potřeba 3 výskyty)
   (odhad = poslední výskyt + typický odstup; je orientační, akce nemusí být pravidelné)
   Zatím jednorázové: Sleva 200 Kč od 1700 Kč
 
@@ -39,16 +40,16 @@ Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Poku
   Sleva % | Jiné               1   0   0   0   0   1   0
   Sleva % | Móda a doplňky     0   0   1   0   1   0   0
   Sleva 200 Kč od 1700 Kč      0   1   0   0   0   0   0
-  Sleva 300 Kč od 2000 Kč      0   0   0   0   0   0   2
+  Sleva 300 Kč od 2000 Kč      0   1   0   0   0   0   2
 
 --- Slevové kódy ---
   Moda25              2×   poprvé 2026-12-18, naposledy 2026-12-23
 
 --- Dlouhodobé / sezónní akce (zvlášť od denních) ---
   2026-12-18 až 2026-12-18: Online | X-MAS Deals slevy na dárky až 60 %
-  2026-12-19 až 2026-12-28: Online
+  2026-12-19 až 2026-12-29: Online
   2026-12-22 až 2026-12-24: Online | Online dárkové karty
   2026-12-25 až 2026-12-26: Online | 25. 12. a 26. 12. sleva 10 % na vše s kupónem v aplikaci Lidl Plus
 
 --- Existuje vzorec ve střídání? ---
-Zatím jen 11 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
+Zatím jen 12 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
