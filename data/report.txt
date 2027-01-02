@@ -1,7 +1,6 @@
-=== Historie: 2026-12-18 až 2027-01-01 (15 dní se záznamem) ===
+=== Historie: 2026-12-18 až 2027-01-02 (16 dní se záznamem) ===
 
 --- Posledních 14 dní: denní akce ---
-2026-12-19 So  Jen dnes řetězové pily a drtičky se slevou 30 % s kupónem v aplikaci Lidl Plus
 2026-12-20 Ne  Pouze dnes SLEVA 300 Kč při nákupu nad 2 000 Kč s kupónem v aplikaci Lidl Plus
 2026-12-21 Po  Jen dnes sleva 25 % na matrace s kupónem v aplikaci Lidl Plus
 2026-12-22 Út  dnes SLEVA 200 Kč při nákupu nad 1 700 Kč v aplikaci Lidl Plus
@@ -15,16 +14,18 @@
 2026-12-30 St  Pouze dnes sleva 25 % na oblečení s kódem Moda25   [kód Moda25]
 2026-12-31 Čt  Jen dnes sleva 30 % na brusky a nebo povlečení a prostěradla s kupóny v aplikaci
 2027-01-01 Pá  Pouze dnes SLEVA 200 Kč při nákupu nad 1 700 Kč v aplikaci Lidl Plus
+2027-01-02 So  Jen dnes sleva 15 % na vše z dílny a zahrady s kupónem v aplikaci Lidl Plus
 
 Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Pokud to není pravda, pošlete text lišty a upravíme rozpoznávání.
 
 --- Typy denních akcí (celkem) ---
-  Sleva % | Móda a doplňky     3×  (20%)
-  Sleva % | Jiné               3×  (20%)
-  Sleva 300 Kč od 2000 Kč      3×  (20%)
-  Sleva 200 Kč od 1700 Kč      2×  (13%)
-  Doprava zdarma               2×  (13%)
-  (bez denní akce)             2×  (13%)
+  Sleva % | Móda a doplňky     3×  (19%)
+  Sleva % | Jiné               3×  (19%)
+  Sleva 300 Kč od 2000 Kč      3×  (19%)
+  Sleva 200 Kč od 1700 Kč      2×  (12%)
+  Doprava zdarma               2×  (12%)
+  (bez denní akce)             2×  (12%)
+  Sleva % | Zahrada            1×  (6%)
 
 --- Které akce se opakují a kdy se mohou vrátit ---
   akce                       počet  naposledy  odstup (medián/min/max)   další výskyt (odhad)
@@ -34,6 +35,7 @@ Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Poku
   Doprava zdarma                 2  2026-12-28   4.0 / 4 / 4             málo dat (potřeba 3 výskyty)
   Sleva 200 Kč od 1700 Kč        2  2027-01-01  10.0 / 10 / 10            málo dat (potřeba 3 výskyty)
   (odhad = poslední výskyt + typický odstup; je orientační, akce nemusí být pravidelné)
+  Zatím jednorázové: Sleva % | Zahrada
 
 --- Typ akce podle dne v týdnu ---
                               Po  Út  St  Čt  Pá  So  Ne
@@ -41,6 +43,7 @@ Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Poku
   Doprava zdarma               1   0   0   1   0   0   0
   Sleva % | Jiné               1   0   0   1   0   1   0
   Sleva % | Móda a doplňky     0   0   2   0   1   0   0
+  Sleva % | Zahrada            0   0   0   0   0   1   0
   Sleva 200 Kč od 1700 Kč      0   1   0   0   1   0   0
   Sleva 300 Kč od 2000 Kč      0   1   0   0   0   0   2
 
@@ -49,9 +52,9 @@ Pozn.: v 2 dnech nebyla rozpoznána denní akce (v liště nebylo 'dnes'?). Poku
 
 --- Dlouhodobé / sezónní akce (zvlášť od denních) ---
   2026-12-18 až 2026-12-18: Online | X-MAS Deals slevy na dárky až 60 %
-  2026-12-19 až 2027-01-01: Online
+  2026-12-19 až 2027-01-02: Online
   2026-12-22 až 2026-12-24: Online | Online dárkové karty
   2026-12-25 až 2026-12-26: Online | 25. 12. a 26. 12. sleva 10 % na vše s kupónem v aplikaci Lidl Plus
 
 --- Existuje vzorec ve střídání? ---
-Zatím jen 15 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
+Zatím jen 16 dní dat. Na posouzení vzorců je potřeba aspoň 28 dní (ideálně 3 měsíce).
